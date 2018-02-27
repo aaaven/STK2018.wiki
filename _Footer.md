@@ -1,1 +1,1 @@
-See Through Kinect, Spring 2017
+![](http://aven.cc/images/logo.png)See Through Kinect, Spring 2017 
