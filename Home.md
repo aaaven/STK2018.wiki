@@ -9,7 +9,7 @@
 ## 01.Review and Overview
 * [Class Overview](Home)
 * [Processing Programming Review](https://github.com/aaaven/MDI2017)
-* Documentation
+* [作业提交](git_instruction)
 
 ## 02.Program a Simple Button
 * [Object Oriented Programming Review](OOP_button)
