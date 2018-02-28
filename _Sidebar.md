@@ -1,12 +1,12 @@
 # See Through Kinect, Spring 2018
 
 ## 01.Review and Overview
-* [Class Overview](Home.md)
+* [Class Overview](Home)
 * [Processing Programming Review](https://github.com/aaaven/MDI2017)
 * Documentation
 
 ## 02.Program a Simple Button
-* [Object Oriented Programming Review](OOP_button.md)
+* [Object Oriented Programming Review](OOP_button)
 * [Key Interaction](key_ix.md)
 * [Button States](btn_states.md)
 * [Affiliated Contents -- ControlP5](http://www.sojamo.de/libraries/controlP5/)
