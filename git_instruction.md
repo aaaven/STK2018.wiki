@@ -21,5 +21,8 @@
 * git add .
 * git commit -m"some message"
 * git push
+* 刷新网页，确认是否上传成功
 
-### 刷新网页，确认是否上传成功
+
+### 练习作业：
+* 整理上学期final project文件，新建repo并命名：MDI_Final, 上传文件
