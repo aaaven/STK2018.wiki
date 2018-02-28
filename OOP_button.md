@@ -26,7 +26,7 @@ if (mouseX > bx && mouseX < bx+w &&
 if (mouseX > bx && mouseX < bx+w &&
     mouseY > by && mouseY < by+h) {//hover
     buttonColor = color(255, 0, 0);
-    if(mosuePressed){//click
+    if(mousePressed){//click
          buttonColor = color(random(255), random(255), random(255));
     }
   } else {
@@ -140,30 +140,31 @@ int checkDistance(float _x, float _y, float _size) {
 y = height/2;
 btn_size = 100;
 
-for (int x = btn_size/2; x += btn_size;  x < width){
- int check = checkDistance(x, y, btn_size);
-  switch(check) {
-  case 0:
-    buttonColor = color(x);
-    break;
-  case 1:
-    buttonColor = color(255, 0, 0);
-    break;
-  case 2:
-        button1Color = color(random(255),random(255),random(255));
-    break;
+for (int x = btn_size/2; x < width; x+=btn_size) {
+    println(x);
+    int check = checkDistance(x, y, btn_size);
+    switch(check) {
+    case 0:
+      buttonColor = color(x/10);
+      break;
+    case 1:
+      buttonColor = color(255, 0, 0);
+      break;
+    case 2:
+      buttonColor = color(random(255), random(255), random(255));
+      break;
+    }
+
+    fill(buttonColor);
+    ellipse(x, y, btn_size, btn_size);
   }
-  
-  fill(buttonColor);
-  ellipse(x, y, btn_size, btn_size);
-}
 ```
 
 * Or two dimentional array for even more:
 
 ```Processing
-for (int y = btn_size/2; y += btn_size;  y < height){
-	for (int x = btn_size/2; x += btn_size;  x < width){
+  for (int y = btn_size/2; y < height; y += btn_size) {
+    for (int x = btn_size/2; x < width; x += btn_size) {
 		//check
 		//draw
 }
@@ -242,7 +243,7 @@ class Button {
 Button button1, button2;
 void setup() {
   size(400, 400);
-  stroke(0);
+  noStroke();
   //init
   button1 = new Button(width/2,height/3,100);
   button2 = new Button(width/2,2*height/3,50);
