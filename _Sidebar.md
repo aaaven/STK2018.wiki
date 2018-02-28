@@ -7,8 +7,8 @@
 
 ## 02.Program a Simple Button
 * [Object Oriented Programming Review](OOP_button)
-* [Key Interaction](key_ix.md)
-* [Button States](btn_states.md)
+* [Key Interaction](key_ix)
+* [Button States](btn_states)
 * [Affiliated Contents -- ControlP5](http://www.sojamo.de/libraries/controlP5/)
 
 ## 03.Leap Motion Introduction
