@@ -45,7 +45,7 @@ void draw(){
 //always loop
 }
 ```
-* Think about variables, scope of variables. 
+* Think about variables, scope of variables.
 
 #### What about other button shapes?
 * For instance, a  circle shape button:
@@ -64,7 +64,7 @@ void draw(){
   }
 ```
 
-### 2.What about program two or more button at one go?
+### 2.What about program two or more buttons at one go?
 
 * Of course, copy and paste always come in handy. Give it a try for 2 buttons.
 
@@ -108,18 +108,18 @@ int checkDistance(float _x, float _y, float _size) {
     }
   } else {
     result = 0;
-  } 
+  }
   return result;
 }
 ```
 
 ```Processing
-  //call the function in draw() 
-  
+  //call the function in draw()
+
   //draw
   fill(button1Color);
   ellipse(x1, y1, size1, size1);
-  
+
   //check
   int check = checkDistance(x1, y1, size1);
   switch(check) {
@@ -278,10 +278,3 @@ void draw() {
 ```
 
 * One more tip: Use multiple taps to manage code.
-
-
-
-
-
-
-  
