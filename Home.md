@@ -17,6 +17,13 @@
 * [Affiliated Contents -- ControlP5](http://www.sojamo.de/libraries/controlP5/)
 
 ## 03.Leap Motion Introduction
+* [Leap Motion Overview/ 简介](https://github.com/aaaven/Interactive-Installation/wiki/Leap-Motion-Overview)
+
+* [Connecting to the Controller/ 设置](https://github.com/aaaven/Interactive-Installation/wiki/Connecting-to-the-Controller)
+
+* [Leap Motion Coordinate Systems/ 坐标系统](https://github.com/aaaven/Interactive-Installation/wiki/Leap-Motion-Coordinate-Systems)
+
+* [Interaction Box/ 最佳捕捉区域](https://github.com/aaaven/Interactive-Installation/wiki/Interaction-Box)
 
 ## 04.Leap Motion: Tracking
 
