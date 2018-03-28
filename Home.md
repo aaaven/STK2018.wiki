@@ -26,10 +26,17 @@
 * [Interaction Box/ 最佳捕捉区域](https://github.com/aaaven/Interactive-Installation/wiki/Interaction-Box)
 
 ## 04.Leap Motion: Tracking
+* [Pinch Button/ 手势按钮]()
+* [Pinch Knob/ 手势旋钮]()
+* [Gestures/ 其他手势]()
 
 ## 05.Pixels
+* [Color/ 颜色]()
+* [Grid/ 网格]()
+* [Pixels/ 像素]()
+* [Pattern/ 图案]()
 
-## 06.Real Time(webcam) Pixel Manipulation
+## 06.Webcam Pixel Manipulation
 
 ##  07.Color Tracking
 
@@ -42,4 +49,3 @@
 ## 11.Particles
 
 ## 12.Skeleton Tracking
-
