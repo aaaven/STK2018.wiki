@@ -2,7 +2,7 @@
 
 ## 01.Review and Overview
 * [Class Overview](Home)
-* [Processing Programming Review](https://github.com/aaaven/MDI2017)
+* [Processing Review](https://github.com/aaaven/MDI2017)
 * [作业提交](git_instruction)
 
 ## 02.Program a Simple Button
