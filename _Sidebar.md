@@ -7,7 +7,7 @@
 
 ## 02.Program a Simple Button
 * [OOP Review](OOP_button)
-* [ 按钮：面向对象编程](OOP_button_zh)
+* [按钮：面向对象编程](OOP_button_zh)
 * [Button States](btn_states)
 * [ControlP5](http://www.sojamo.de/libraries/controlP5/)
 
