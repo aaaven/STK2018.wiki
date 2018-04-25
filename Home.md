@@ -1,10 +1,9 @@
-# **See Through Kinect／Kinect看世界（Spring 2018）**
+# ** See Through Kinect／Kinect看世界（Spring 2018）**
 
 ###### @ New Media& Communication Program, WPP school. Shanghai Art and Design Academy
 
 ###### @上海工艺美院，WPP学院，新媒体系
-
-###### * by [Aven Le Zhou](www.aven.cc)
+* by [Aven Le Zhou](http:www.aven.cc)
 
 ## 01.Review and Overview
 * [Class Overview](Home)
