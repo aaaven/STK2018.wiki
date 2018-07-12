@@ -1,0 +1,8 @@
+### Images available for Kinect v2:
+
+| Image resources 	| Init function             	| Get image function            	| Image size   	| Depth 	|
+|:-----------------:	|:---------------------------:	|:-------------------------------:	|:--------------:	|:-------:	|
+| HD video        	| kinect2.initVideo();      	| kinect2.getVideoImage()       	| 1920 \* 1080 	| N/A    	|
+| IR              	| kinect2.initIR();         	| kinect2.getIrImage();         	| 512 \* 424   	| N/A    	|
+| Depth           	| kinect2.initDepth();      	| kinect2.getDepthImage();      	| 512 \* 424   	| 0~4499  	|
+| Registered      	| kinect2.initRegistered(); 	| kinect2.getRegisteredImage(); 	| 512 \* 512   	| 0~4499  	|
